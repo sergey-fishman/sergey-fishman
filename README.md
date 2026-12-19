@@ -22,6 +22,24 @@ My name is Sergey Fishman. I am a student QA engineer working with both manual a
 
 Some of the projects I created while studying.
 
+### Currently in development -> ['Online store' full-stack test target pet project](https://github.com/sergey-fishman/online-store-course)
+A web application based on the PERN stack (PostgreSQL, express, react js, node js). Hosted locally only. 
+
+This is an educational project based on a YouTube tutorial. The original repository can be found here: https://github.com/utimur/online-store-full-course 
+
+The features already included:
+- Postgres database
+- RESTful API server with four resources: /user, /type, /brand, /device
+- JWT authorization
+- Two authentication roles: Admin and Customer
+- Web pages: Login/Registration, Shop, Device, Admin panel
+- Shop page filter items and pagination
+
+What is expected to be added in the future:
+- Test documentation Google Spreadsheets
+- Basket page
+- And more...
+
 ### Client-Server Demo (mini-project)
 
 A pet web application that implements a basic client-server architecture (an HTML form submitted to a server) with a single REST resource. It is hosted locally only and includes full testing documentation and automated tests.
