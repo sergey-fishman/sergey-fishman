@@ -28,7 +28,7 @@ A web application based on the PERN stack (PostgreSQL, express, react js, node j
 This is an educational project based on a YouTube tutorial. The original repository can be found here: https://github.com/utimur/online-store-full-course 
 
 The features already included:
-- Postgres database
+- PostgreSQL database
 - RESTful API server with four resources: /user, /type, /brand, /device
 - JWT authorization
 - Two authentication roles: Admin and Customer
